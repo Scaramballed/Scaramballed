@@ -1,16 +1,64 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Scaramballed/Scaramballed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+┌──────────────────────────────────────────┐
+│  Scaramballed                        [ ] │
+├──────────────────────────────────────────┤
+```
 
-Here are some ideas to get you started:
+<img src="assets/rei.jpg" width="260" alt="ascii portrait" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+├──────────────────────────────────────────────────────────┤
+│  > CS student · building toward                          │
+│    university-level computer science and Mathematics     │
+└──────────────────────────────────────────────────────────┤                
+```
+
+</div>
+
+<br>
+
+```
+┌─ about ────────────────────────────────────
+│
+│  studying CS fundamentals from the ground
+│  up — algorithms, data structures, and
+│  the theory behind them
+│
+│  based in Kathmandu → heading to Germany
+│  for undergrad
+│
+└────────────────────────────────────────────
+```
+
+```
+┌─ currently ────────────────────────────────
+│
+│  [x] python
+│  [ ] german — B2 → C1
+│  [ ] ricing distros lmao 
+│  [ ] leets
+│  
+│
+└────────────────────────────────────────────
+```
+
+```
+┌─ stack ────────────────────────────────────
+│
+│  python · git
+│
+└────────────────────────────────────────────
+```
+
+<div align="center">
+
+```
+┌────────────────────────────────────────────┐
+│  reach me                                   │
+│  github.com/Scaramballed                    │
+└────────────────────────────────────────────┘
+```
+
+</div>
