@@ -6,7 +6,7 @@
 ├──────────────────────────────────────────┤
 ```
 
-<img src="assets/rei.jpg" width="260" alt="ascii portrait" />
+<img src="rei.jpg" width="100" alt="ascii portrait" />
 
 ```
 ├──────────────────────────────────────────────────────────┤
