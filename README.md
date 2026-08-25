@@ -39,7 +39,7 @@
 ├──────────────────────────────────────────────────────────┤
 │  > CS student · building toward                          │
 │    university-level computer science and Mathematics     │
-└──────────────────────────────────────────────────────────┤                
+               
 ```
 
 </div>
