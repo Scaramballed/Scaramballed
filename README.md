@@ -85,7 +85,7 @@
 ┌────────────────────────────────────────────┐
 │  reach me                                  │
 │  github.com/Scaramballed                   |
-|  instagram: scaramballed                   │
+|  instagram: openscarathropic               │
 └────────────────────────────────────────────┘
 ```
 
